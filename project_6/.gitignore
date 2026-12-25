@@ -1,0 +1,8 @@
+# Большие исходные/промежуточные данные
+data/*
+!data/rfm_clusters.csv
+
+# Служебные файлы Python/Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
